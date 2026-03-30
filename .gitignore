@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+.DS_Store
+.dotnet_home/
+.dotnet_home*/
+.nuget/
+.nuget*/
